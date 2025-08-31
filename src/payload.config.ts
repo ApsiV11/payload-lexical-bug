@@ -34,11 +34,6 @@ export default buildConfig({
       }),
     ],
   }),
-  localization: {
-    locales: ['fi', 'en'],
-    defaultLocale: 'fi',
-    fallback: true,
-  },
   secret: process.env.PAYLOAD_SECRET || '',
   typescript: {
     outputFile: path.resolve(dirname, 'payload-types.ts'),

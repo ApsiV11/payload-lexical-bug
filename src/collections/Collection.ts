@@ -4,10 +4,9 @@ export const Collection: CollectionConfig = {
   slug: 'collection',
   fields: [
     {
-      name: 'localizedRichTextField',
+      name: 'richTextField',
       type: 'richText',
       required: true,
-      localized: true,
     },
     {
       name: 'otherField',

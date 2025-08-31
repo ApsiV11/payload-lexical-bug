@@ -91,7 +91,7 @@ export interface Config {
   };
   globals: {};
   globalsSelect: {};
-  locale: 'fi' | 'en';
+  locale: null;
   user: User & {
     collection: 'users';
   };
@@ -163,7 +163,7 @@ export interface RelationshipBlock {
  */
 export interface Collection {
   id: number;
-  localizedRichTextField: {
+  richTextField: {
     root: {
       type: string;
       children: {
@@ -273,7 +273,7 @@ export interface PayloadMigration {
  * via the `definition` "collection_select".
  */
 export interface CollectionSelect<T extends boolean = true> {
-  localizedRichTextField?: T;
+  richTextField?: T;
   otherField?: T;
   updatedAt?: T;
   createdAt?: T;
